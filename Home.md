@@ -14,10 +14,14 @@ A possible workaround should be to detect the signal in the sense of an [RF sign
 
 It is important to preserve the galvanic isolation of the bus. Hence the detector schematic:
 
+<p align="center"> 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/etherProbe/master/wikiIllustrations/etherProbe_schematic.png" width = "700">
+</p>
 
 One shall notice that the available ethernet magnetics have 4 lanes. Considering that we target to analyze one bus at a time (RX and TX), it makes sense to implement 2 lanes.
 
 Cherry on the cake, why not to layout a 2-sided PCB. The online vendors are so cheap that it would be stupid not to afford a professional device:
 
+<p align="center"> 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/etherProbe/master/wikiIllustrations/etherProbe_Top_JLCPCB.png" width = "250">
+</p>
