@@ -1,4 +1,4 @@
-# a mockup tinker
+# A mockup tinker
 
 Of course, there is always too much lead time when you order your PCB's and magnetics in china.
 On the other one hand, there is exactly the right component on this old PC motherboard.
