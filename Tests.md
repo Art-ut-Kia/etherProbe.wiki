@@ -11,5 +11,7 @@ The lower curve (yellow, channel #2) is the output of the etherProbe. On can cle
 But most of all, the lesson learnt from this project is that this probe is of no help when used on a fast Ethernet link. It has been tested at **100Mbps** (the frequency of fast ethernet) and it works well. Unfortunately, only a continuous signal of about 600mV is observed. A deeper analysis of the documentation brings the explaination:
 * during intermessage gaps, 1's are transmitted permanenly (bit stuffing)
 * the MLT-3 modulation scheme translates 1's into transitions. This results in the following sequence : 0, +1, 0, -1, 0, +1, ...
+
 The result is that there is always an RF activity on a 100BASE-T link so that this too simple etherProbe has no chance to show packets passing.
+
 A more sophisticated tool, decoding MLT-3 modulation, would be required.
