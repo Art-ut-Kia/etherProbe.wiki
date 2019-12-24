@@ -4,7 +4,7 @@ The following screenshot was obtained with the etherProbe mockup (the one assemb
 
 ![etherProbe Oscillogram](https://raw.githubusercontent.com/Art-ut-Kia/etherProbe/master/wikiIllustrations/oscillogram.png)
 
-The upper curve (the green one, channel #1) is a 200Hz rectangular signal that is received by a first nucleo board to clock it. On each rising edge of this signal, the nucleo board updates a plant model and then transmits its state vector over Ethernet to 4 other nucleo boards (one UDP packet for each one).
+The upper curve (the green one, channel #1) is a 200Hz rectangular signal that is received by a first nucleo board to clock it. On each rising edge of this signal, the said first nucleo board updates a plant model and then transmits its state vector over Ethernet to 4 other nucleo boards (one UDP packet for each one).
 
 The lower curve (yellow, channel #2) is the output of the etherProbe. On can clearly distinguish the 4 packets. Their duration is the expected one (about 6000 bits at **10Mbps** = 0.6ms). However, during the interval between messages, it can be observed that the signal doesn't completely fall down to zero. This is due to the tradeoff made between the bandwidth and the sensitivity. The selected output resistor (220k) ensures a good sensitivity, but on the other hand, the time constant is a little bit greater than desired (about 20µs). It shall also be noticed that there is no filtering capacitor, except the 10pF of the oscilloscope probe.
 
