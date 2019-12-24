@@ -1,8 +1,8 @@
 # a mockup tinker
 
-Of course, there is some lead time when you order PCB's in china.
-On the other hand, there is exactly the right ethernet magnetic on this old PC motherboard.
-Well, let's cut a piece of perfboard and solder the components required for a 1-channel probe:
+Of course, there is always too much lead time when you order your PCB's and magnetics in china.
+On the other one hand, there is exactly the right component on this old PC motherboard.
+Well, let's cut a piece of perf-board and solder the components required for a 1-channel probe:
 ![the mockup](https://raw.githubusercontent.com/Art-ut-Kia/etherProbe/master/wikiIllustrations/etherProbe_Mockup.jpg)
 
 Here we are done. Let test it!
