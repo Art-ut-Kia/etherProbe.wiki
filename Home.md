@@ -1,7 +1,6 @@
-# How to build an etherProbe (and why/how to use it)
+## How to build an etherProbe (and why/how to use it)
 
-
-## Motivation
+### Motivation
 
 One of my projects operates several nucleo boards interconnected via an Ethernet LAN. This system is to have hard real time characteristics; so it is instrumental to master scheduling. Hence, one of the aspects was to check what packets were actually present on the network, and when they occurred.
 
@@ -11,7 +10,7 @@ Unfortunately, the hobbyist’s oscilloscopes generally haven't enough bandwidth
 
 A possible workaround should be to detect the signal in the sense of an [RF signal detection](https://analog.intgckts.com/rf-power-detector/diode-detector-2/).
 
-## Engineering
+### Engineering
 
 It is important to preserve the galvanic isolation of the bus. Hence the detector schematic:
 
