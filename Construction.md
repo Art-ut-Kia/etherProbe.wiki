@@ -1,4 +1,4 @@
-# Construction
+# a mockup tinker
 
 Of course, there is some lead time when you order PCB's in china.
 On the other hand, there is exactly the right ethernet magnetic on this old PC motherboard.
