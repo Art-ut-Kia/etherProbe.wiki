@@ -2,7 +2,7 @@
 
 ## Motivation
 
-One of my projects operates several nucleo boards interconnected via an Ethernet LAN. This system is to have hard real time characteristics; hence it is instrumental to master scheduling. Hence, one of the aspects was to check what packets were actually present on the network, and when they occurred.
+One of my projects operates several nucleo boards interconnected via an Ethernet LAN. This system is to have hard real time characteristics; so it is instrumental to master scheduling. Hence, one of the aspects was to check what packets were actually present on the network, and when they occurred.
 
 The most sraightforward idea is to connect an oscilloscope probe on the RX and TX twisted pairs via a [network derivation](https://github.com/Art-ut-Kia/EthernetTap/wiki).
 
