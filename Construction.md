@@ -10,3 +10,7 @@ Here we are done. Let test it!
 Thanks to the [Ethernet Tap](https://github.com/Art-ut-Kia/EthernetTap/wiki), it is easy to connect the probe to the LAN.
 
 On the next page we elaborate on the test results.
+
+# using the real PCB
+
+_Well, I will write this down when they will arrive from china!_
