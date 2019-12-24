@@ -18,7 +18,7 @@ It is important to preserve the galvanic isolation of the bus. Hence the detecto
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/etherProbe/master/wikiIllustrations/etherProbe_schematic.png" width = "700">
 </p>
 
-One shall notice that the available ethernet magnetics have 4 lanes. Considering that we target to analyze one bus at a time (RX and TX), it makes sense to implement 2 lanes.
+One shall notice that most of the available 10/100BASE-T ethernet magnetics have 2 lanes. Considering that we target to analyze both RX and TX of an Ethernet link, this is good news.
 
 Cherry on the cake, why not to layout a 2-sided PCB. The online vendors are so cheap that it would be stupid not to afford a professional device:
 
