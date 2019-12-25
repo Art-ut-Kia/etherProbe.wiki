@@ -12,6 +12,6 @@ But most of all, the lesson learnt from this project is that this probe is of no
 * during inter-message gaps, 1's are transmitted permanenly (bit stuffing)
 * the [MLT-3 modulation](https://en.wikipedia.org/wiki/MLT-3_encoding) scheme translates each one into a transition. This results in the following sequence : 0, +1, 0, -1, 0, +1, ...
 
-One can conclude that there is always an RF activity on a 100BASE-T link, so that this too simple etherProbe has no chance to show packets passing.
+One can conclude that there is an uninterrupted RF activity on a 100BASE-T link, hence a probe that simple has no chance to show packets passing.
 
 A more sophisticated tool, decoding MLT-3 modulation, would be required.
